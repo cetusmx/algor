@@ -9,6 +9,7 @@
 <style>
   :root {
     --ink: #0A0E17;
+    --ink-page: #1C1C39;
     --ink-2: #121826;
     --paper: #F6F6F3;
     --line: #E2E2DC;
@@ -54,7 +55,7 @@
   }
   .page:last-child { page-break-after: auto; break-after: auto; }
   @media screen { .page { margin: 24px auto; box-shadow: 0 20px 60px rgba(0,0,0,0.25); } }
-  .page.dark { background: var(--ink); color: #fff; }
+  .page.dark { background: var(--ink-page); color: #fff; }
   .page::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--orange); }
 
   .grid-bg {
@@ -227,7 +228,7 @@
       <div class="box tint" style="margin-top:14px">
         <p class="label" style="color:var(--orange);margin-bottom:4px">Áreas donde ya operan nuestras herramientas</p>
         <ul class="chip-row">
-          <li>Recursos humanos</li><li>Entregas</li><li>Tecnología</li><li>Almacén</li><li>Compras</li><li>Ventas</li><li>Dirección</li>
+          <li>Recursos humanos</li><li>Tecnología</li><li>Almacén</li><li>Compras</li><li>Ventas</li><li>Dirección</li>
         </ul>
       </div>
     </div>

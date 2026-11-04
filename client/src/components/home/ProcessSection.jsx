@@ -41,8 +41,8 @@ const SOLVED_PROCESSES = [
     desc: 'Permisos de entrada y salida para el personal técnico que atiende garantías en sitio.'
   },
   {
-    area: 'Entregas a clientes',
-    desc: 'Vales de entrega con código QR que el mensajero valida al momento, con registro de todo su ciclo desde que se emiten hasta que se aplican.'
+    area: 'Ventas',
+    desc: 'Localizador de sellos hidráulicos por medidas (pulgadas o milímetros) y material, una búsqueda que el sistema administrativo no tiene. En un clic: existencias, precio, último costo y a quién se le compró la última vez.'
   },
   {
     area: 'Tecnología',
@@ -160,7 +160,7 @@ export default function ProcessSection() {
         <div className="relative border-t border-white/10">
           {SOLVED_PROCESSES.map(({ area, desc }, idx) => (
             <Reveal
-              key={area}
+              key={`${area}-${idx}`}
               delay={idx * 40}
               className="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 py-6 border-b border-white/10 group"
             >
