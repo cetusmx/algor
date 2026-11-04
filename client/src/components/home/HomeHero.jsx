@@ -101,7 +101,7 @@ export default function HomeHero() {
               </Link>
               <Link to="/casos-de-uso">
                 <Button variant="outline" size="lg" className="w-full sm:w-auto">
-                  Ver casos de estudio
+                  Ver casos
                 </Button>
               </Link>
             </div>

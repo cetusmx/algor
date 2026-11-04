@@ -19,7 +19,7 @@ export default function CaseSalesFlow() {
           <div className="absolute top-0 right-0 w-96 h-96 bg-brand-orange/20 rounded-full blur-3xl opacity-50 -translate-y-1/2 translate-x-1/2" />
           <div className="max-w-7xl mx-auto px-6 relative z-10">
             <Link to="/casos-de-uso" className="inline-flex items-center text-sm font-medium text-brand-orange hover:text-white transition-colors mb-8">
-              &larr; Volver a casos de estudio
+              &larr; Volver a casos
             </Link>
             
             <div className="flex flex-col lg:flex-row items-center gap-12">

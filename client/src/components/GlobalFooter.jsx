@@ -7,7 +7,7 @@ const COLUMNS = [
   {
     title: 'Empresa',
     links: [
-      { to: '/casos-de-uso', label: 'Casos de estudio' },
+      { to: '/casos-de-uso', label: 'Casos' },
       { to: '/servicios', label: 'Servicios' },
       { to: '/salesflow', label: 'SalesFlow' },
       { to: '/contacto/agendar', label: 'Agendar una llamada' }

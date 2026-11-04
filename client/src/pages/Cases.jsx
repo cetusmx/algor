@@ -157,7 +157,7 @@ export default function Cases() {
           <div className="wrap relative pt-36 md:pt-44 pb-16 md:pb-20">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
               <div className="lg:col-span-8">
-                <Eyebrow className="mb-8">Casos de estudio</Eyebrow>
+                <Eyebrow className="mb-8">Casos</Eyebrow>
                 <h1 className="text-[2.75rem] leading-[1.02] sm:text-6xl lg:text-7xl font-extrabold text-ink">
                   Procesos reales, resueltos con software.
                 </h1>

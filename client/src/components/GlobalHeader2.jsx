@@ -5,7 +5,7 @@ import Logo from './Logo';
 import Button from './Button';
 
 const NAV = [
-  { to: '/casos-de-uso', label: 'Casos de estudio' },
+  { to: '/casos-de-uso', label: 'Casos' },
   { to: '/servicios', label: 'Servicios' },
   { to: '/salesflow', label: 'SalesFlow' }
 ];

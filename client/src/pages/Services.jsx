@@ -21,7 +21,7 @@ const SERVICES = [
     ],
     example: {
       text: 'Suite para inventarios cíclicos y generales: aplicación móvil en terminales Zebra para contar con códigos de barras y plataforma web para gestionar mermas y ajustes, con el balance en tiempo real para decidir en el momento.',
-      link: { to: '/casos-de-uso', label: 'Ver casos de estudio' }
+      link: { to: '/casos-de-uso', label: 'Ver casos' }
     }
   },
   {
@@ -69,7 +69,7 @@ const SERVICES = [
     ],
     example: {
       text: 'Capa de integración en tiempo real sobre un ERP comercial, para alimentar herramientas modernas sin interrumpir el sistema que la empresa sigue usando.',
-      link: { to: '/casos-de-uso', label: 'Ver casos de estudio' }
+      link: { to: '/casos-de-uso', label: 'Ver casos' }
     }
   },
   {
@@ -85,7 +85,7 @@ const SERVICES = [
     ],
     example: {
       text: 'Optimización de costos de infraestructura en la nube redimensionando servicios y automatizando los despliegues.',
-      link: { to: '/casos-de-uso', label: 'Ver casos de estudio' }
+      link: { to: '/casos-de-uso', label: 'Ver casos' }
     }
   },
   {
@@ -101,7 +101,7 @@ const SERVICES = [
     ],
     example: {
       text: 'Fundación del área de TI de una pyme con un CTO como servicio: mesa de soporte interno, gestión de licencias, inventario de activos y políticas básicas, documentado y con bases para crecer.',
-      link: { to: '/casos-de-uso', label: 'Ver casos de estudio' }
+      link: { to: '/casos-de-uso', label: 'Ver casos' }
     }
   }
 ];

@@ -174,7 +174,7 @@ export default function ProcessSection() {
             className="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 py-6 border-b border-white/10 group hover:bg-white/[0.03] transition-colors"
           >
             <span className="md:col-span-1" />
-            <span className="md:col-span-3 font-mono text-[11px] uppercase tracking-[0.16em] text-white/40 pt-1">Casos de estudio</span>
+            <span className="md:col-span-3 font-mono text-[11px] uppercase tracking-[0.16em] text-white/40 pt-1">Casos</span>
             <span className="md:col-span-8 text-white font-semibold text-[17px] flex items-center gap-2">
               Ver cómo se resolvieron
               <ArrowUpRight className="w-4 h-4 text-brand-orange transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
