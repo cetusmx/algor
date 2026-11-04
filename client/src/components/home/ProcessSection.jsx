@@ -42,7 +42,7 @@ const SOLVED_PROCESSES = [
   },
   {
     area: 'Ventas',
-    desc: 'Localizador de sellos hidráulicos por medidas (pulgadas o milímetros) y material, una búsqueda que el sistema administrativo no tiene. En un clic: existencias, precio, último costo y a quién se le compró la última vez.'
+    desc: 'Localizador de productos por sus características físicas, una funcionalidad que un sistema administrativo tradicional no tiene. En un clic: existencias, precio, último costo y a quién se le compró la última vez.'
   },
   {
     area: 'Tecnología',
@@ -147,7 +147,7 @@ export default function ProcessSection() {
           <Reveal className="lg:col-span-7">
             <Eyebrow dark className="mb-6">Procesos resueltos</Eyebrow>
             <h3 className="text-3xl md:text-5xl font-extrabold leading-[1.05]">
-              Un proceso es un proceso, venga del área que venga
+              Herramientas para procesos de toda la empresa
             </h3>
           </Reveal>
           <Reveal delay={120} className="lg:col-span-5 lg:self-end">
@@ -220,6 +220,13 @@ export default function ProcessSection() {
             </h3>
             <p className="text-body text-lg leading-relaxed">
               Platícanos cómo lo llevan hoy. En una llamada de 30 minutos te decimos cómo lo resolveríamos, en cuánto tiempo y con qué inversión aproximada.
+            </p>
+            <p className="text-muted mt-4">
+              ¿No tienes área de sistemas? También podemos ser tu{' '}
+              <Link to="/servicios#consultoria" className="text-ink font-semibold underline underline-offset-4 decoration-line hover:text-brand-orange hover:decoration-brand-orange transition-colors">
+                dirección tecnológica por horas
+              </Link>
+              .
             </p>
           </div>
           <Link to="/contacto/agendar" className="flex-shrink-0">

@@ -4,7 +4,7 @@ import Button from '../Button';
 import Eyebrow from '../ui/Eyebrow';
 
 const FEED = [
-  { time: '08:42', area: 'Ventas', text: 'Sello 50 × 60 mm en poliuretano localizado', meta: 'Existencias, precio y último costo · un clic' },
+  { time: '08:42', area: 'Ventas', text: 'Producto localizado por medidas y material', meta: 'Existencias, precio y último costo · un clic' },
   { time: '09:10', area: 'Recursos humanos', text: 'Permiso de salida autorizado', meta: 'Técnico de garantías · sitio cliente' },
   { time: '09:27', area: 'Compras', text: 'OC-2026-881 generada desde XML', meta: '14 partidas · precios cotejados' },
   { time: '09:31', area: 'Ventas', text: 'Cotización 4821 enviada por agente IA', meta: 'PDF · existencias confirmadas' },

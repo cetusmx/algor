@@ -99,7 +99,10 @@ const SERVICES = [
       'Acompañamiento en la evaluación y negociación con proveedores de software.',
       'Dirección tecnológica por horas para empresas sin área de sistemas.'
     ],
-    example: null
+    example: {
+      text: 'Fundación del área de TI de una pyme con un CTO como servicio: mesa de soporte interno, gestión de licencias, inventario de activos y políticas básicas, documentado y con bases para crecer.',
+      link: { to: '/casos-de-uso', label: 'Ver casos de estudio' }
+    }
   }
 ];
 

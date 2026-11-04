@@ -90,6 +90,16 @@ const CASES = [
       'Cotizar pasó de horas a minutos, con información real y sin depender de que alguien conteste en la oficina.'
   },
   {
+    area: 'Ventas · Catálogo',
+    title: 'Localizador de productos por características físicas',
+    situation:
+      'Una distribuidora industrial recibe pedidos de clientes que describen el producto por sus características físicas: medidas, en pulgadas o milímetros, y material. El sistema administrativo solo permite buscar por clave o descripción, así que encontrar el producto correcto dependía de la memoria del vendedor y de recorrer el catálogo a mano.',
+    built:
+      'Un localizador conectado por API al sistema administrativo que busca por medidas y material, atributos por los que el sistema no tiene manera de consultar. Cada resultado muestra en un clic existencias, precio, último costo y a quién se le compró la última vez.',
+    changed:
+      'La pieza correcta se encuentra en segundos y el vendedor responde en una sola consulta si hay, a cuánto se vende y cuánto costó. El proceso de venta ganó agilidad sin cambiar el sistema administrativo.'
+  },
+  {
     area: 'Dirección',
     title: 'Tableros de dirección en tiempo real',
     situation:
@@ -154,7 +164,7 @@ export default function Cases() {
               </div>
               <div className="lg:col-span-4">
                 <p className="text-lg text-body leading-relaxed">
-                  Doce casos contados completos: la situación que encontramos, lo que construimos y lo que cambió. Sin páginas aparte.
+                  Trece casos contados completos: la situación que encontramos, lo que construimos y lo que cambió. Sin páginas aparte.
                 </p>
               </div>
             </div>
