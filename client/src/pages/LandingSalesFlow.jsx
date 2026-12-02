@@ -7,7 +7,6 @@ import LSF_Seller from '../components/landing-salesflow/LSF_Seller';
 import LSF_Susurro from '../components/landing-salesflow/LSF_Susurro';
 import LSF_Supervision from '../components/landing-salesflow/LSF_Supervision';
 import LSF_Platform from '../components/landing-salesflow/LSF_Platform';
-import LSF_Pricing from '../components/landing-salesflow/LSF_Pricing';
 import LSF_FAQ from '../components/landing-salesflow/LSF_FAQ';
 import GlobalFooter from '../components/GlobalFooter';
 
@@ -30,7 +29,6 @@ export default function LandingSalesFlow() {
         <LSF_Susurro />
         <LSF_Supervision />
         <LSF_Platform />
-        <LSF_Pricing />
         <LSF_FAQ />
       </main>
       <GlobalFooter cta={FOOTER_CTA} />

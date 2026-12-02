@@ -6,7 +6,6 @@ import Button from '../Button';
 const NAV = [
   { href: '#como-funciona', label: 'Cómo funciona' },
   { href: '#vendedor', label: 'Para tu equipo' },
-  { href: '#precios', label: 'Planes' },
   { href: '#preguntas', label: 'Preguntas' }
 ];
 

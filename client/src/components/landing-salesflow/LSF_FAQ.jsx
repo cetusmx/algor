@@ -59,7 +59,7 @@ export default function LSF_FAQ() {
     <Section id="preguntas" className="border-t border-line" innerClassName="py-24 md:py-32">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
         <Reveal className="lg:col-span-4">
-          <Eyebrow index="08" className="mb-8">Preguntas frecuentes</Eyebrow>
+          <Eyebrow index="07" className="mb-8">Preguntas frecuentes</Eyebrow>
           <h2 className="text-3xl md:text-4xl font-extrabold leading-[1.05] text-ink mb-6">
             Lo que nos preguntan antes de empezar.
           </h2>
